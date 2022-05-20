@@ -1,1 +1,1 @@
-Wklej tutaj wymagania do projektu
+Lista zadań do wykonania: powinna umożliwiać dodawanie zadań i odznaczanie ich wykonania. Zadania mogą należeń do różnych kategorii, mieć różny stopień pilności. Niektóre zadania mogą mieć określony termin wykonania (lub rozpoczęcia i zakończenia). Do zadań możemy dodawać "pod-zadania" (kroki).
